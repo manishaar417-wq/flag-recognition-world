@@ -1,0 +1,19 @@
+# Core ML and deep learning libraries
+# Versions match the existing Python 3.14.2 environment checked on this machine.
+tensorflow>=2.22.0
+keras>=3.16.0
+
+# Image processing and numerical computing
+opencv-python>=5.1.0
+pillow>=12.1.0
+numpy>=2.4.0
+
+# Visualization and evaluation metrics
+matplotlib>=3.10.8
+scikit-learn>=1.10.0
+
+# Web application
+streamlit>=1.68.0
+
+# Dataset download utility (for fetching publicly licensed flag images)
+requests>=2.31.0
